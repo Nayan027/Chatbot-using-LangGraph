@@ -1,0 +1,6 @@
+langgraph
+langchain-core
+langchain-perplexity
+pydantic
+dotenv
+ipykernel
